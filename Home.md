@@ -1,4 +1,4 @@
-
+Laravel Factory
 
 1 - php artisan make:factory BankFactory
 
